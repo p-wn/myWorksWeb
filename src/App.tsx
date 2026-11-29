@@ -438,7 +438,7 @@ export default function App() {
                     <div className="absolute -left-[21px] top-1.5 w-2 h-2 rounded-full bg-point ring-4 ring-white transition-all group-hover:scale-125" />
                     <div className="flex flex-col md:flex-row md:items-center gap-2 md:gap-4">
                       <span className="text-xs font-mono font-bold text-point bg-teal-50 px-2.5 py-1 rounded-lg w-fit">26.11.30</span>
-                      <p className="text-sm text-slate-700 font-medium">WMII SKIN for Beatoraja / bmz-player 리절트스킨 Double Battle시 IR비표시 및 랜덤OFF일때 텍스트 제거(미러 등 옵션적용시에만 표시), bmz에서 플레이스킨 오토 스크래치 노트 표시시 녹색 노트로 표시 </p>
+                      <p className="text-sm text-slate-700 font-medium">WMII SKIN for Beatoraja / bmz-player 리절트스킨 랜덤OFF일때 텍스트 제거(미러 등 옵션적용시에만 표시), bmz에서 플레이스킨 오토 스크래치 노트 표시시 녹색 노트로 표시 </p>
                     </div> 
                   </div>
                   <div className="relative group">
