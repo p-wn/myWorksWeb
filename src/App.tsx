@@ -5,7 +5,7 @@ import { Download, Github, Mail, Palette, Gamepad2, ChevronRight, Calendar, X, Z
 const SKINS = [
   {
     id: 1,
-    title: "WMII RESULT SKIN for beatoraja",
+    title: "WMII RESULT SKIN for beatoraja / bmz-player",
     category: "Beatoraja",
     description: "Beatoraja & bmz-player용 FHD 리절트스킨.  select키로 정보창 전환가능, 코스리절트 사용시 각 스테이지 정보는 WMII 리절트를 사용해야만 표시가능",
     images: [
@@ -14,12 +14,12 @@ const SKINS = [
       "/images/skins/wmii-result-beatoraja/03.webp",
       "/images/skins/wmii-result-beatoraja/04.webp",
     ],
-    downloadUrl: "https://drive.google.com/file/d/1-TKe0QuOq23lSAVQbj5nuEyjpR12ozIC/view?usp=sharing",
-    date: "26.11.05",
+    downloadUrl: "https://drive.google.com/file/d/1kwlmMn0C0niTOUTrB6BkI-pBFR-A4b7v/view?usp=sharing",
+    date: "26.11.30",
   },
   {
     id: 2,
-    title: "WMII PLAY SKIN for beatoraja",
+    title: "WMII PLAY SKIN for beatoraja / bmz-player",
     category: "Beatoraja",
     description: "Beatoraja & bmz-player용 FHD 플레이스킨. AC,WIDE 비율, 7,14,5,10 keys 대응",
     images: [
@@ -28,8 +28,8 @@ const SKINS = [
       "/images/skins/wmii-play-beatoraja/03.webp",
       "/images/skins/wmii-play-beatoraja/04.webp",
     ],
-    downloadUrl: "https://drive.google.com/file/d/1Df2QeIzqOJ-0Kbkwze5y9OYaaYgcWCoA/view?usp=sharing",
-    date: "26.11.04",
+    downloadUrl: "https://drive.google.com/file/d/1bOq4nmG0aDKv5cLlBStqwhbf_2-kHb5p/view?usp=sharing",
+    date: "26.11.30",
   },
   {
     id: 3,
@@ -434,6 +434,13 @@ export default function App() {
               </div>
               <div className="space-y-4 max-h-[260px] overflow-y-auto pr-2 scrollbar-thin scrollbar-thumb-slate-200 scrollbar-track-transparent">
                 <div className="relative border-l-2 border-slate-100 pl-4 space-y-6 py-1">
+                                    <div className="relative group">
+                    <div className="absolute -left-[21px] top-1.5 w-2 h-2 rounded-full bg-point ring-4 ring-white transition-all group-hover:scale-125" />
+                    <div className="flex flex-col md:flex-row md:items-center gap-2 md:gap-4">
+                      <span className="text-xs font-mono font-bold text-point bg-teal-50 px-2.5 py-1 rounded-lg w-fit">26.11.30</span>
+                      <p className="text-sm text-slate-700 font-medium">WMII SKIN for Beatoraja / bmz-player 리절트스킨 Doulble Battle시 IR비표시 및 랜덤OFF일때 텍스트 제거(미러 등 옵션적용시에만 표시), bmz에서 플레이스킨 오토 스크래치 노트 표시시 녹색 노트로 표시 </p>
+                    </div> 
+                  </div>
                   <div className="relative group">
                     <div className="absolute -left-[21px] top-1.5 w-2 h-2 rounded-full bg-point ring-4 ring-white transition-all group-hover:scale-125" />
                     <div className="flex flex-col md:flex-row md:items-center gap-2 md:gap-4">
