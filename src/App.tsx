@@ -14,22 +14,22 @@ const SKINS = [
       "/images/skins/wmii-result-beatoraja/03.webp",
       "/images/skins/wmii-result-beatoraja/04.webp",
     ],
-    downloadUrl: "https://drive.google.com/file/d/1kwlmMn0C0niTOUTrB6BkI-pBFR-A4b7v/view?usp=sharing",
-    date: "26.11.30",
+    downloadUrl: "https://drive.google.com/file/d/1FNNNNKQPTBkBMgD_mI1Ib8ntvNwwEF7j/view?usp=sharing",
+    date: "26.12.4",
   },
   {
     id: 2,
     title: "WMII PLAY SKIN for beatoraja / bmz-player",
     category: "Beatoraja",
-    description: "Beatoraja & bmz-player용 FHD 플레이스킨. AC,WIDE 비율, 7,14,5,10 keys 대응",
+    description: "Beatoraja & bmz-player용 FHD 플레이스킨. AC,WIDE 비율, 7,14,5,10 keys, BMZ BATTLE모드 대응",
     images: [
       "/images/skins/wmii-play-beatoraja/01.webp",
       "/images/skins/wmii-play-beatoraja/02.webp",
       "/images/skins/wmii-play-beatoraja/03.webp",
       "/images/skins/wmii-play-beatoraja/04.webp",
     ],
-    downloadUrl: "https://drive.google.com/file/d/1bOq4nmG0aDKv5cLlBStqwhbf_2-kHb5p/view?usp=sharing",
-    date: "26.11.30",
+    downloadUrl: "https://drive.google.com/file/d/1WUdv5x88XHAX60htMjhsbSPKhff2hYVp/view?usp=sharing",
+    date: "26.12.4",
   },
   {
     id: 3,
@@ -434,11 +434,18 @@ export default function App() {
               </div>
               <div className="space-y-4 max-h-[260px] overflow-y-auto pr-2 scrollbar-thin scrollbar-thumb-slate-200 scrollbar-track-transparent">
                 <div className="relative border-l-2 border-slate-100 pl-4 space-y-6 py-1">
+                     <div className="relative group">
+                    <div className="absolute -left-[21px] top-1.5 w-2 h-2 rounded-full bg-point ring-4 ring-white transition-all group-hover:scale-125" />
+                    <div className="flex flex-col md:flex-row md:items-center gap-2 md:gap-4">
+                      <span className="text-xs font-mono font-bold text-point bg-teal-50 px-2.5 py-1 rounded-lg w-fit">26.12.4</span>
+                      <p className="text-sm text-slate-700 font-medium">WMII SKIN for Beatoraja / bmz-player 리절트스킨 타겟명 길이 안삐져나가도록 조정, bmz용 Battle 스킨추가, G-battle mode 및 Auto Battle 에서 사용가능 </p>
+                    </div> 
+                  </div>
                                     <div className="relative group">
                     <div className="absolute -left-[21px] top-1.5 w-2 h-2 rounded-full bg-point ring-4 ring-white transition-all group-hover:scale-125" />
                     <div className="flex flex-col md:flex-row md:items-center gap-2 md:gap-4">
                       <span className="text-xs font-mono font-bold text-point bg-teal-50 px-2.5 py-1 rounded-lg w-fit">26.11.30</span>
-                      <p className="text-sm text-slate-700 font-medium">WMII SKIN for Beatoraja / bmz-player 리절트스킨 랜덤OFF일때 텍스트 제거(미러 등 옵션적용시에만 표시), bmz에서 플레이스킨 오토 스크래치 노트 표시시 녹색 노트로 표시 </p>
+                      <p className="text-sm text-slate-700 font-medium">WMII SKIN for Beatoraja / bmz-player 리절트스킨   랜덤OFF일때 텍스트 제거(미러 등 옵션적용시에만 표시), bmz에서 플레이스킨 오토 스크래치 노트 표시시 녹색 노트로 표시 </p>
                     </div> 
                   </div>
                   <div className="relative group">
