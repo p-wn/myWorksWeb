@@ -14,8 +14,8 @@ const SKINS = [
       "/images/skins/wmii-result-beatoraja/03.webp",
       "/images/skins/wmii-result-beatoraja/04.webp",
     ],
-    downloadUrl: "https://drive.google.com/file/d/1FNNNNKQPTBkBMgD_mI1Ib8ntvNwwEF7j/view?usp=sharing",
-    date: "26.12.4",
+    downloadUrl: "https://drive.google.com/file/d/1ji9AuHTciQgl6CzRFfqEz_au6E605NvL/view?usp=sharing",
+    date: "26.12.11",
   },
   {
     id: 2,
@@ -28,8 +28,8 @@ const SKINS = [
       "/images/skins/wmii-play-beatoraja/03.webp",
       "/images/skins/wmii-play-beatoraja/04.webp",
     ],
-    downloadUrl: "https://drive.google.com/file/d/1WUdv5x88XHAX60htMjhsbSPKhff2hYVp/view?usp=sharing",
-    date: "26.12.4",
+    downloadUrl: "https://drive.google.com/file/d/1Xo6D2EmUW9wif3KUkY5NXAhXBBjLRBoS/view?usp=sharing",
+    date: "26.12.11",
   },
   {
     id: 3,
@@ -434,6 +434,13 @@ export default function App() {
               </div>
               <div className="space-y-4 max-h-[260px] overflow-y-auto pr-2 scrollbar-thin scrollbar-thumb-slate-200 scrollbar-track-transparent">
                 <div className="relative border-l-2 border-slate-100 pl-4 space-y-6 py-1">
+                                       <div className="relative group">
+                    <div className="absolute -left-[21px] top-1.5 w-2 h-2 rounded-full bg-point ring-4 ring-white transition-all group-hover:scale-125" />
+                    <div className="flex flex-col md:flex-row md:items-center gap-2 md:gap-4">
+                      <span className="text-xs font-mono font-bold text-point bg-teal-50 px-2.5 py-1 rounded-lg w-fit">26.12.11</span>
+                      <p className="text-sm text-slate-700 font-medium">WMII RESULT UPDATE: COURSE RESULT MAX시 GRAPH 수정 및 FC,MAX 클리어문자 색 조정, PLAY스킨 상세 판정창 bga 안가리게 변경 </p>
+                    </div> 
+                  </div>
                      <div className="relative group">
                     <div className="absolute -left-[21px] top-1.5 w-2 h-2 rounded-full bg-point ring-4 ring-white transition-all group-hover:scale-125" />
                     <div className="flex flex-col md:flex-row md:items-center gap-2 md:gap-4">
