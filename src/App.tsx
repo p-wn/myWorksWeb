@@ -28,7 +28,7 @@ const SKINS = [
       "/images/skins/wmii-play-beatoraja/03.webp",
       "/images/skins/wmii-play-beatoraja/04.webp",
     ],
-    downloadUrl: "https://drive.google.com/file/d/1Xo6D2EmUW9wif3KUkY5NXAhXBBjLRBoS/view?usp=sharing",
+    downloadUrl: "https://drive.google.com/file/d/1D-XPvw9ODgv-A99E08nFB48k4KqFObKf/view?usp=sharing",
     date: "26.12.12",
   },
   {
