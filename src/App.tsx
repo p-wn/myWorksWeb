@@ -438,7 +438,7 @@ export default function App() {
                     <div className="absolute -left-[21px] top-1.5 w-2 h-2 rounded-full bg-point ring-4 ring-white transition-all group-hover:scale-125" />
                     <div className="flex flex-col md:flex-row md:items-center gap-2 md:gap-4">
                       <span className="text-xs font-mono font-bold text-point bg-teal-50 px-2.5 py-1 rounded-lg w-fit">26.12.12</span>
-                      <p className="text-sm text-slate-700 font-medium">WMII RESULT/PLAY 축소, 확대관련 제외 필터제거, 이미지들 투명부분 픽셀색을 검정으로 변경(덮어쓰기 필수) </p>
+                      <p className="text-sm text-slate-700 font-medium">WMII RESULT/PLAY 축소, 확대관련 제외 필터제거, 이미지들 투명부분 픽셀색을 검정으로 변경, 판정문자 간격조정(덮어쓰기 필수) </p>
                     </div> 
                   </div>
                                        <div className="relative group">
