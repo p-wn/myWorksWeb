@@ -14,8 +14,8 @@ const SKINS = [
       "/images/skins/wmii-result-beatoraja/03.webp",
       "/images/skins/wmii-result-beatoraja/04.webp",
     ],
-    downloadUrl: "https://drive.google.com/file/d/1ji9AuHTciQgl6CzRFfqEz_au6E605NvL/view?usp=sharing",
-    date: "26.12.11",
+    downloadUrl: "https://drive.google.com/file/d/1SC4tGW-wG1vkfSqdqGZ2p4mpE_gjbYjt/view?usp=sharing",
+    date: "26.12.12",
   },
   {
     id: 2,
@@ -29,7 +29,7 @@ const SKINS = [
       "/images/skins/wmii-play-beatoraja/04.webp",
     ],
     downloadUrl: "https://drive.google.com/file/d/1Xo6D2EmUW9wif3KUkY5NXAhXBBjLRBoS/view?usp=sharing",
-    date: "26.12.11",
+    date: "26.12.12",
   },
   {
     id: 3,
@@ -434,6 +434,13 @@ export default function App() {
               </div>
               <div className="space-y-4 max-h-[260px] overflow-y-auto pr-2 scrollbar-thin scrollbar-thumb-slate-200 scrollbar-track-transparent">
                 <div className="relative border-l-2 border-slate-100 pl-4 space-y-6 py-1">
+                       <div className="relative group">
+                    <div className="absolute -left-[21px] top-1.5 w-2 h-2 rounded-full bg-point ring-4 ring-white transition-all group-hover:scale-125" />
+                    <div className="flex flex-col md:flex-row md:items-center gap-2 md:gap-4">
+                      <span className="text-xs font-mono font-bold text-point bg-teal-50 px-2.5 py-1 rounded-lg w-fit">26.12.12</span>
+                      <p className="text-sm text-slate-700 font-medium">WMII RESULT/PLAY 축소, 확대관련 제외 필터제거, 이미지들 투명부분 픽셀색을 검정으로 변경(덮어쓰기 필수) </p>
+                    </div> 
+                  </div>
                                        <div className="relative group">
                     <div className="absolute -left-[21px] top-1.5 w-2 h-2 rounded-full bg-point ring-4 ring-white transition-all group-hover:scale-125" />
                     <div className="flex flex-col md:flex-row md:items-center gap-2 md:gap-4">
